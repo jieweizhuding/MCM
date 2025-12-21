@@ -1,0 +1,19 @@
+\begin{thebibliography}{1}
+
+\bibitem{Giordano}
+Frank~R. Giordano, William~P. Fox, and Steven~B. Horton.
+\newblock {\em A First Course in Mathematical Modeling}.
+\newblock Brooks/Cole Cengage Learning, 5th edition, 2013.
+
+\bibitem{Wolpert1996}
+D.~H. Wolpert.
+\newblock The lack of a priori distinctions between learning algorithms.
+\newblock {\em Neural Computation}, 8(7):1341--1390, 1996.
+
+\bibitem{Jiang2020}
+Yushan Jiang, Ning Yang, Qingqi Yao, et~al.
+\newblock Real-time moisture control in sintering process using offline online
+  narx neural networks.
+\newblock {\em Neurocomputing}, 396:209--215, 2020.
+
+\end{thebibliography}

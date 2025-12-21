@@ -1,0 +1,357 @@
+\documentclass{mcmthesis}
+\mcmsetup{
+tcn = JS06012026001, problem = A,        %% tcn is team control number
+titleinsummary = true,             %% title appears on summary sheet
+}                                  %% true/fasle ,title is invisible in summary sheet
+
+%%%% Font Options
+%\usepackage{mathptmx}     %% Romam font
+%\usepackage{txfonts}      %% New Romam font
+\usepackage{mathpazo}     %% COMAP font
+\usepackage{hyperref}
+%%%% Several international standard mathematical symbols
+\providecommand{\diff}{\mathop{}\!\mathrm{d}} %% derivatived
+\providecommand{\me}{\mathrm{e}}              %% exponential
+\providecommand{\mi}{\mathrm{i}}              %% complex number i
+\usepackage{natbib} 
+%%%%Setting titles dot ending
+\usepackage[titles]{tocloft}
+\renewcommand\cftsecdotsep{\cftdotsep}
+
+\renewcommand{\appendixpagename}{\Large\bfseries Appendices}
+
+%%%%Format Synopsis part
+%%%%¸Selectable Synopsis,Memo or Handout
+\fancypagestyle{Synopsis}{
+\fancyhf{}
+\lhead{\sffamily \team}
+\rhead{\sffamily Synopsis/Memo/Handout}
+}
+
+%%%% MCM/ICM paper title
+\title{\bfseries 2026NEUQMCM PreContest}
+
+\begin{document}
+
+%%%%%Summary Sheet part
+\begin{summary}
+
+ The summary is an essential part of your MCM/ICM paper and should appear as the first page of your solution report. The judges place considerable weight on the summary, and winning papers are often distinguished from other papers based on the quality of the summary.
+
+ \begin{itemize}
+   \item To write a good summary, imagine that a reader will choose whether to read the body of the paper based on your summary: Your concise presentation in the summary should inspire a reader to learn about the details of your work.
+   \item You should write the summary last, as it should clearly describe your approach to the problem and, most prominently, your most important conclusions. Ensure you plan time after solving your problem to write a comprehensive and articulate summary.
+   \item Summaries that are mere restatements of the contest problem, or are a cut-and-paste boilerplate from the Introduction are generally considered to be weak.
+ \end{itemize}
+
+%%%% Keywords
+\noindent
+\textbf{Key Words:}
+cardiovascular; machine learning; logistic regression
+\end{summary}
+
+%%%%Generate the summary sheet
+\maketitle
+
+%%%%Generate table of contents
+\newpage
+\tableofcontents
+
+%%%%%Generate Synopsis/Memo/Handout.
+\newpage
+\thispagestyle{Synopsis}
+\begin{center}
+\bfseries\Large
+Synopsis/Memo/Handout
+\end{center}
+%
+%This is Synopsis/Memo/Handout.
+
+%%%% Begin the main paper part
+\newpage
+\setcounter{page}{1}
+\section{Problem Background and Related Research Overview}
+
+Domain knowledge about the problem should be described. The corresponding citation and references, following guidance provided here. Double-check citations to ensure they are accurate and are properly referenced.
+
+For example, for mathematical modeling beginners,
+the book named `A First Course in Mathematical Modeling' \cite{Giordano}
+is a good reference.
+
+\subsection{Problem Background}
+
+The team's solution should be articulate, concise, and organized in order to allow the reader to easily follow the solution process and conclusions. Key statements should present major ideas and results.
+ \begin{itemize}
+   \item A Table of Contents assists the reader in previewing the organization of your report.
+   \item Present a clarification or restatement of the problem as appropriate.
+   \item Present a clear exposition of all variables and hypotheses.
+   \item State and justify reasonable assumptions that bear on the problem.
+   \item Present an analysis of the problem, motivating or justifying the model being used.
+   \item Summarize derivations, computations, or illustrative examples in the main body of the solution, and leave lengthy derivations and/or calculations and data in appropriate appendices.
+   \item Include a design of the model. Discuss how the model could be tested, to include error analysis, sensitivity, and/or stability.
+   \item Discuss any apparent strengths or weaknesses to your model or approach.
+   \item Provide a conclusion and report results explicitly.
+   \item Document resources and references.
+ \end{itemize}
+
+
+
+\subsection{Related Work}
+
+For mathematical modeling beginners,
+the book named `A First Course in Mathematical Modeling' \cite{Giordano}
+is a good reference.
+
+\section{Assumptions and Data Preprocessing}
+
+
+
+\subsection{Assumptions}
+
+\subsubsection{Definition of Variables:}
+\begin{itemize}
+  \item Classify variables (e.g., decision variables, state variables, control variables, parameters, intermediate variables).  
+  \item Clearly define each variable’s physical/actual meaning, measurement units, and value range (e.g., non-negativity, integer constraints).  
+  \item Explain why variables are selected (relevance to the problem’s core objectives).  
+  \item Clarify simplifications (e.g., ignoring negligible factors to avoid over-complexity).  
+\end{itemize}
+\subsubsection{Key Principles}
+\begin{itemize}  
+\item Clarity: Symbols/variables must be self-explanatory (avoid overly complex abbreviations).  
+\item Relevance: Only include variables critical to the model’s objectives (exclude redundant factors).  
+\item Consistency: Maintain uniform notation across assumptions, model formulation, and analysis.
+\end{itemize}
+
+\subsection{Data Preprocessing}
+
+Data preprocessing is a core step in data science/machine learning workflows, focusing on transforming raw data into a clean, structured format suitable for modeling. Its key components include:
+ 
+ 1. Data Collection $\&$ Integration
+ \begin{itemize}
+\item Gather data from multiple sources (databases, APIs, CSV files, sensors, etc.).
+\item Resolve inconsistencies (e.g., different schemas, duplicate records) and merge datasets into a unified structure.
+    \end{itemize}
+
+ 2. Data Cleaning
+ \begin{itemize}
+   \item Handle missing values: Imputation (mean/median/mode for numerical data, mode for categorical data, KNN imputation) or deletion (if missing rate is extremely low).
+   \item Remove outliers: Detect via statistical methods (Z-score, IQR) or visualization (boxplots, scatter plots), then correct, remove, or cap/floor outliers.
+   \item Eliminate duplicates: Identify and delete redundant records to avoid bias.
+   \item Fix data errors: Correct typos, inconsistent formats (e.g., date formats: "2025-11-29" vs. "11/29/2025"), and invalid values (e.g., negative ages).
+ \end{itemize}
+
+
+
+\section{Exploratory Data Analysis}
+1. Clearly indicate the use of LLMs or other AI tools in their report, including which model was used and for what purpose. Please use inline citations and the reference section. Also append the Report on Use of AI (described below) after your 25-page solution.\\
+2. Verify the accuracy, validity, and appropriateness of the content and any citations generated by language models and correct any errors or inconsistencies.\\
+3. Provide citation and references, following guidance provided here. Double-check citations to ensure they are accurate and are properly referenced.\\
+4. Be conscious of the potential for plagiarism since LLMs may reproduce substantial text from other sources. Check the original sources to be sure you are not plagiarizing someone else's work.
+
+
+\begin{Theorem} \label{thm:freeLunch}
+No free lunch.
+\end{Theorem}
+
+In mathematical folklore, the "no free lunch" (NFL) theorem (sometimes pluralized) of
+David Wolpert and William Macready
+appears in the 1997 "No Free Lunch Theorems for Optimization" \cite{Wolpert1996}.
+Wolpert had previously derived no free lunch theorems for machine learning (statistical inference)
+\cite{Wolpert1996}.
+
+\begin{Lemma}[Moore's Law]\label{thm:mooreLaw}
+Processor speeds, or overall processing power for computers will double every two years.
+\end{Lemma}
+
+\begin{proof}
+Moore's law is a 1965 observation made by Intel co-founder Gordon E. Moore
+that the number of transistors placed in an integrated circuit (IC)
+or chip doubles approximately every two years.[See Fig.\ref{fig:01}]
+Because Moore's observation has been frequently cited and
+used for research and development by multiple organizations,
+and it has been proven repeatedly, it is known as Moore's law.
+\end{proof}
+%% Latex figure example
+\begin{figure}[ht]
+\label{fig:01}
+\small
+\centering
+\includegraphics[width=12cm]{mcm-fig-1.pdf}
+\caption{The Curve Plane of System with form of pdf}
+\end{figure}
+
+\begin{figure}[htpb]
+\label{fig:02}
+\small
+\centering
+\includegraphics[scale=0.5]{mcm-fig-2.eps}
+\caption{The Curve Plane of System with form of eps}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\begin{minipage}[b]{.35\textwidth}
+\includegraphics[scale=.225]{Fig1.jpg}
+\par\vspace{0pt}
+%\caption{}
+\end{minipage}
+\hspace{1cm}
+\begin{minipage}[b]{.35\textwidth}
+\includegraphics[scale=.3]{Fig2.png}
+\par\vspace{0pt}
+%\caption{}
+\end{minipage}
+\caption{Comparison}
+\end{figure}
+
+It follows that
+\begin{equation}\label{equ:aa}
+a^2 + b^2 = c^2
+\end{equation}
+
+Include your model design and justification for type model used or developed\cite{Jiang2020}.
+
+Calculating and simplifying the model:
+\[
+\frac{\diff y}{\diff x} = f(x)g(y)
+\]
+
+\section{Machine Learning Methods for Classification}
+
+The equation \eqref{equ:aa} has told that
+
+\[
+\begin{pmatrix}
+  a_{11}  & a_{12}  & a_{13}   \\
+  a_{21}  & a_{22}  & a_{23}   \\
+  a_{31}  & a_{32}  & a_{33}
+\end{pmatrix}
+= \frac{\text{Opposite}}{\text{Hypotenuse}}\cos^{-1} \theta \arcsin \theta
+\]
+
+\[
+p_{j}=
+\begin{cases}
+0,             & \text{if $j$ is odd}\\
+r!\,(-1)^{j/2},& \text{if $j$ is even}
+\end{cases}
+\]
+
+\[
+\arcsin \theta  = \oint\limits_\varphi \lim_{x \to \infty } \frac{n!}{r! (n - r)!} %\eqno (23)
+\]
+
+The normal distribution, also known as the Gaussian distribution,
+would be the most important continuous distribution.
+For $-\infty < \mu < +\infty$ and $\sigma > 0$,
+the normal distribution is denoted by $N(\mu, \sigma^2)$,
+and its probability density is given by
+\[
+f(x)=\frac{1}{\sqrt{2 \pi} \sigma} \exp \left\{ -\frac{(x - \mu)^2}{2 \sigma^2} \right\}.
+\]
+The cumulative distribution function (cdf) of a normal variable $X$ is written by
+\[
+F(x) = P(X \le x) = \int_{-\infty} ^x f(t) \diff t
+= \int_{-\infty} ^x  \frac{1}{\sqrt{2 \pi} \sigma}
+  \me^{-\frac{(t - \mu)^2}{2 \sigma^2}} \diff t,
+\]
+denoted by $X \sim N(\mu, \sigma^2)$ with probability density function (pdf)
+$f(x)=\frac{1}{\sqrt{2 \pi} \sigma} \me^{-\frac{(x - \mu)^2}{2 \sigma^2}}$.
+
+The frequency property of a controlled system is analyzed  via
+\[
+G(\mi \omega) = G(s)\Big|_{s = \mi \omega}  = A(\omega) \me^{\mi \phi(\omega)}= U(\omega) + \mi V(\omega).
+\]
+
+
+\section{Simulation Result and Model evaluation}
+
+Describe model testing and sensitivity analysis, including error analysis, etc.
+\begin{table}[h]
+\caption{A three-line form}
+\begin{center}
+\begin{tabular}{p{60pt}p{180pt}p{180pt}}
+\toprule
+system     & Version & Editor \\
+\midrule
+Windows     & Mik\TeX  & \TeX{}MakerX \\
+Unix/Linux  & te\TeX   & Kile \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}
+
+
+\section{Conclusion}
+
+ The team's solution should be articulate, concise, and organized in order to allow the reader to easily follow the solution process and conclusions. Key statements should present major ideas and results.
+ \begin{itemize}
+   \item A Table of Contents assists the reader in previewing the organization of your report.
+   \item Present a clarification or restatement of the problem as appropriate.
+   \item Present a clear exposition of all variables and hypotheses.
+   \item State and justify reasonable assumptions that bear on the problem.
+   \item Present an analysis of the problem, motivating or justifying the model being used.
+   \item Summarize derivations, computations, or illustrative examples in the main body of the solution, and leave lengthy derivations and/or calculations and data in appropriate appendices.
+   \item Include a design of the model. Discuss how the model could be tested, to include error analysis, sensitivity, and/or stability.
+   \item Discuss any apparent strengths or weaknesses to your model or approach.
+   \item Provide a conclusion and report results explicitly.
+   \item Document resources and references.
+ \end{itemize}
+
+\label{LastPage2}
+\addcontentsline{toc}{section}{References}
+
+\bibliographystyle{unsrt}  % 设置参考文献样式,按参考文献在文档中出现的顺序排序
+\bibliography{references}    % 引用 .bib 文件
+
+%\newpage
+%\lhead{\sffamily \team}
+%\rhead{\sffamily Appendices }
+
+\begin{appendices}
+
+\subsection*{Appendix A: Programmes Codes}
+
+Here are simulation programmes we used in our model as follow.
+
+\textbf{\textcolor[rgb]{0.98,0.00,0.00}{Input matlab source:}}
+\lstinputlisting[language=Matlab]{./code/mcmthesis-matlab1.m}
+
+
+\textcolor[rgb]{0.98,0.00,0.00}{\textbf{Input C++ source:}}
+\lstinputlisting[language=C++]{./code/mcmthesis-sudoku.cpp}
+
+
+\textcolor[rgb]{0.98,0.00,0.00}{\textbf{Input Python source:}}
+\lstinputlisting[language=Python]{./code/mnist_svm.py}
+
+
+\textcolor[rgb]{0.98,0.00,0.00}{\textbf{Input R source:}}
+\lstinputlisting[language=R, linerange={1-20,35-50}]{./code/Chapter1.R}
+
+\end{appendices}
+\newpage
+\section*{\center{Report on Use of AI}}
+Think carefully about how to document and reference whatever tools the team may choose to use. A variety of style guides are beginning to incorporate policies for the citation and referencing of AI tools. Use inline citations and list all AI tools used in the reference section of your 25-page solution.
+Whether or not a team chooses to use AI tools, the main solution report is still limited to 25 pages. If a team chooses to utilize AI, following the end of your report, add a new section titled Report on Use of AI. This new section has no page limit and will not be counted as part of the 25-page solution.
+Examples (this is not exhaustive these examples to your situation):\\
+
+1. OpenAI ChatGPT (Jan 8, 2024 version, ChatGPT-4,) \\
+Query1: <insert the exact wording you input into the AI tool> \\
+Output1: <insert the complete output from the AI tool>\\
+Query2: <insert the exact wording you input into the AI tool> \\
+Output2: <insert the complete output from the AI tool>\\
+
+2. OpenAI Ernie (Jan 8, 2024 version, Ernie 4.0) \\
+Query: <insert the exact wording of any subsequent input into the AI tool> \\
+Output: <insert the complete output from the second query>\\
+
+3. Github CoPilot (Jan 8, 2024 version) \\
+Query: <insert the exact wording you input into the AI tool> \\
+Output: <insert the complete output from the AI tool>\\
+
+4. Google Bard (Jan 9, 2024 version) \\
+Query: <insert the exact wording of your query> \\
+Output: <insert the complete output from the AI tool>\\
+
+\end{document}
