@@ -1,17 +1,14 @@
 import joblib
 import numpy as np
 import pandas as pd
-
 class MoisturePredictor:
     """含水量预测器 - 生产级"""
-
-    def __init__(self, model_path='moisture_content_predictor.pkl'):
+    def __init__(self, model_path='../模型构造/moisture_content_predictor.pkl'):
         """加载固化模型"""
         self.pipeline = joblib.load(model_path)
         self.model = self.pipeline['model']
         self.scaler = self.pipeline['scaler']
         self.feature_names = self.pipeline['feature_names']
-
     def predict(self, input_data):
         """
         输入一次数据，输出水分含量
