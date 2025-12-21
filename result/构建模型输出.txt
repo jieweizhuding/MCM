@@ -1,0 +1,42 @@
+Data shape: (38190, 11)
+Target variable statistics:
+  Mean: 6.5639
+  Std: 0.0530
+  Min: 6.1500
+  Max: 7.6500
+  Coefficient of Variation: 0.81%
+
+Training set size: 30552
+Test set size: 7638
+
+Model Performance:
+  Training R²: 0.5013
+  Test R²: 0.4829
+  Test MAE: 0.028121
+  Test MSE: 0.001436
+  Overfitting gap: 0.0184
+  Cross-validation R²: 0.4592 (±0.0221)
+
+================================================================================
+DETAILED ERROR ANALYSIS
+================================================================================
+                               Metric    Value                  Interpretation
+            Mean Absolute Error (MAE) 0.028121          Average absolute error
+        Root Mean Square Error (RMSE) 0.037893 Standard deviation of residuals
+Mean Absolute Percentage Error (MAPE)  0.4283%        Average percentage error
+     Median Absolute Percentage Error  0.3275%         Median percentage error
+                  90th Percentile APE  0.9129%  90% of errors below this value
+                          Maximum APE  6.0022%                Worst-case error
+                             R² Score   0.4829                 Goodness of fit
+                   Explained Variance   48.29%     Variance explained by model
+
+================================================================================
+ERROR TOLERANCE ANALYSIS
+================================================================================
+Error Tolerance  Accuracy (%)       Interpretation
+        < 0.005     12.398534  Very high precision
+         < 0.01     24.469756       High precision
+         < 0.02     47.080388       Good precision
+         < 0.03     64.545693 Acceptable precision
+         < 0.05     84.472375   Standard precision
+✅ 模型已固化保存到: moisture_content_predictor.pkl
